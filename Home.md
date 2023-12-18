@@ -1,1 +1,1 @@
-Welcome to the lc-hax wiki!
+WORK IN PROGRESS
